@@ -1,0 +1,1 @@
+{"name":"@soulagent/logger","version":"0.1.0","description":"Flexible logging library with multiple transports","main":"dist/index.js","types":"dist/index.d.ts","scripts":{"build":"tsc"},"keywords":["logger","logging","debug","log"],"author":"SoulAgent Team","license":"MIT","devDependencies":{"typescript":"^5.0.0"}}
